@@ -1,0 +1,53 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Trained model weights (8.7 GB — download via instructions in README) ──────
+# Models live at HSI_DRIVE_ROOT/models/ (outside this repo by default)
+# If you place models/ inside the repo, exclude them:
+models/
+deberta_base/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# ── Large data artifacts ───────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tar.bz2
+repomix-output.xml
+
+# ── Logs and runtime outputs ───────────────────────────────────────────────────
+logs/
+training_logs/
+*.log
+*.jsonl
+
+# ── OS / IDE ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ── Personal / unrelated files ─────────────────────────────────────────────────
+*.ics
+*.html
+*.pdf
+backups/
